@@ -1,0 +1,99 @@
+# Database Configuration
+database:
+  path: "database/ecommerce.db"
+
+# Data Paths
+data_paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  analytics: "data/analytics"
+
+# Data Generation Settings
+generator:
+  transactions_per_minute: 50
+  customer_events_per_minute: 100
+  batch_size: 1000
+
+# Processing Settings
+processing:
+  stream_interval_seconds: 60
+  batch_schedule: "daily"
+
+# Product Catalog
+products:
+  - id: "PROD001"
+    name: "Laptop"
+    category: "Electronics"
+    min_price: 500
+    max_price: 2000
+  - id: "PROD002"
+    name: "Smartphone"
+    category: "Electronics"
+    min_price: 200
+    max_price: 1500
+  - id: "PROD003"
+    name: "Headphones"
+    category: "Electronics"
+    min_price: 30
+    max_price: 300
+  - id: "PROD004"
+    name: "T-Shirt"
+    category: "Clothing"
+    min_price: 10
+    max_price: 50
+  - id: "PROD005"
+    name: "Jeans"
+    category: "Clothing"
+    min_price: 30
+    max_price: 100
+  - id: "PROD006"
+    name: "Running Shoes"
+    category: "Sports"
+    min_price: 50
+    max_price: 200
+  - id: "PROD007"
+    name: "Coffee Maker"
+    category: "Home"
+    min_price: 40
+    max_price: 300
+  - id: "PROD008"
+    name: "Book"
+    category: "Books"
+    min_price: 10
+    max_price: 40
+  - id: "PROD009"
+    name: "Gaming Console"
+    category: "Electronics"
+    min_price: 300
+    max_price: 600
+  - id: "PROD010"
+    name: "Watch"
+    category: "Accessories"
+    min_price: 50
+    max_price: 500
+
+# Countries and Cities
+locations:
+  Sri Lanka:
+    - Colombo
+    - Kandy
+    - Galle
+    - Jaffna
+    - Negombo
+  India:
+    - Mumbai
+    - Delhi
+    - Bangalore
+    - Chennai
+  USA:
+    - New York
+    - Los Angeles
+    - Chicago
+  UK:
+    - London
+    - Manchester
+  Singapore:
+    - Singapore
+  Australia:
+    - Sydney
+    - Melbourne
